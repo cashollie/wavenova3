@@ -1,0 +1,50 @@
+Com certeza\!
+
+Aqui está o prompt consolidado. Use esse texto completo na plataforma Replit AI para gerar o nosso site.
+
+```
+Crie um e-commerce chamado "Wave Nova", focado na venda de produtos digitais para produtores musicais. O site deve ser especializado em: sample packs, drum kits, MIDI packs, presets e instrumentos virtuais. A estética deve ser moderna, profissional e minimalista, com foco na performance em dispositivos móveis.
+
+**Estilo Visual:** Adote uma Dark UI (Interface Escura) inspirada em plataformas como Ableton, Beatstars e Splice. Use uma paleta de cores escura (tons de preto, cinza-escuro e grafite) com cores vibrantes para destaque (roxo, ciano ou laranja). A tipografia deve ser moderna e limpa, com ícones e botões suaves e animações sutis. Cards de produtos devem ter um brilho suave com um efeito de 'hover' elegante. Priorize o contraste entre texto e fundo para facilitar a leitura.
+
+**Funcionalidades Principais:**
+- **Home:** Vitrine de produtos em destaque com um player de áudio flutuante. O player deve ter botões de: Play/Pause, Like, Adicionar aos favoritos, e Adicionar ao carrinho.
+- **Navegação:** Menu fixo com as abas: "Navegar", "Meus Downloads", "Gêneros", "Instrumentos", "Presets" e "MIDI".
+- **Busca e Filtros:** Sistema de busca com autocomplete inteligente. Filtros avançados por: Gênero, Instrumento, BPM e Tipo de arquivo (WAV, MIDI, etc.).
+- **Sistema de Usuário:** Login e cadastro via Firebase Auth ou Auth.js.
+- **Painel do Usuário:** Área completa com abas para:
+    - **Favoritos:** Lista de produtos favoritados.
+    - **Histórico de Downloads:** Lista de todos os pacotes baixados.
+    - **Dados da Conta:** Informações pessoais e de login.
+    - **Plano Atual:** Exibe o plano do usuário (Grátis ou Premium), com acesso fácil aos pacotes adquiridos e à biblioteca exclusiva para assinantes, incluindo a opção de re-download.
+
+**Planos e Pagamentos:**
+- **Página de Planos:** Apresente um comparativo claro entre o plano gratuito e o premium. O plano premium deve ser descrito com os seguintes benefícios:
+    - Acesso a pacotes exclusivos vendidos por valor fixo.
+    - Acesso a uma biblioteca de samples exclusiva com novos pacotes semanais para assinantes.
+- **Integração:** Implemente o Stripe para checkout, billing, renovação e cancelamento automático das assinaturas.
+
+**Área de Administração (Painel de Upload):**
+- **Acesso Restrito:** Área protegida para administradores.
+- **Campos do Produto:** Formulário para upload com os seguintes campos:
+    - Nome do pacote
+    - Descrição (curta e longa)
+    - Tags
+    - Preview de áudio (upload do arquivo)
+    - Imagem de capa
+    - Quantidade e tipo de samples no pacote
+    - Opção para restringir o acesso a assinantes.
+
+**Tecnologias Sugeridas:**
+- **Frontend:** Next.js (com SSR) e TailwindCSS.
+- **Autenticação:** Firebase Auth ou NextAuth.
+- **Pagamentos:** Stripe.
+- **Banco de Dados:** Supabase ou MySQL.
+- **Gerenciamento de Estado:** Zustand ou Redux.
+- **Deploy:** Vercel ou similar.
+- **Armazenamento:** Previews de áudio hospedados via CDN (Cloudflare R2 ou S3).
+
+**Otimizações e Design:**
+- Otimização para SEO (URLs amigáveis).
+- Design modular e responsivo, priorizando a experiência mobile.
+```

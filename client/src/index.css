@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(210, 40%, 8%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(210, 40%, 8%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(210, 40%, 8%);
+  --primary: hsl(210, 40%, 8%);
+  --primary-foreground: hsl(0, 0%, 98%);
+  --secondary: hsl(210, 40%, 96%);
+  --secondary-foreground: hsl(210, 40%, 8%);
+  --muted: hsl(210, 40%, 96%);
+  --muted-foreground: hsl(215, 16%, 47%);
+  --accent: hsl(210, 40%, 96%);
+  --accent-foreground: hsl(210, 40%, 8%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --border: hsl(214, 32%, 91%);
+  --input: hsl(214, 32%, 91%);
+  --ring: hsl(210, 40%, 8%);
+  --chart-1: hsl(12, 76%, 61%);
+  --chart-2: hsl(173, 58%, 39%);
+  --chart-3: hsl(197, 37%, 24%);
+  --chart-4: hsl(43, 74%, 66%);
+  --chart-5: hsl(27, 87%, 67%);
+  --radius: 0.5rem;
+  
+  /* Wave Nova Dark Theme Colors */
+  --wave-dark: hsl(0, 0%, 4%);
+  --wave-gray: hsl(0, 0%, 10%);
+  --wave-medium: hsl(0, 0%, 16%);
+  --wave-light: hsl(0, 0%, 23%);
+  --wave-purple: hsl(256, 87%, 66%);
+  --wave-cyan: hsl(188, 94%, 43%);
+  --wave-orange: hsl(43, 96%, 56%);
+  
+  /* Font families */
+  --font-inter: 'Inter', sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.dark {
+  --background: var(--wave-dark);
+  --foreground: hsl(0, 0%, 95%);
+  --card: var(--wave-gray);
+  --card-foreground: hsl(0, 0%, 95%);
+  --popover: var(--wave-gray);
+  --popover-foreground: hsl(0, 0%, 95%);
+  --primary: var(--wave-purple);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: var(--wave-medium);
+  --secondary-foreground: hsl(0, 0%, 95%);
+  --muted: var(--wave-medium);
+  --muted-foreground: hsl(215, 16%, 57%);
+  --accent: var(--wave-light);
+  --accent-foreground: hsl(0, 0%, 95%);
+  --destructive: hsl(0, 62%, 30%);
+  --destructive-foreground: hsl(0, 0%, 95%);
+  --border: var(--wave-light);
+  --input: var(--wave-medium);
+  --ring: var(--wave-purple);
+  --chart-1: hsl(220, 70%, 50%);
+  --chart-2: hsl(160, 60%, 45%);
+  --chart-3: hsl(30, 80%, 55%);
+  --chart-4: hsl(280, 65%, 60%);
+  --chart-5: hsl(340, 75%, 55%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    @apply dark;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-inter);
+    font-feature-settings: 'cv11', 'ss01';
+    font-variation-settings: 'opsz' 32;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .font-inter {
+    font-family: var(--font-inter);
+  }
+  
+  .bg-wave-dark {
+    background-color: var(--wave-dark);
+  }
+  
+  .bg-wave-gray {
+    background-color: var(--wave-gray);
+  }
+  
+  .bg-wave-medium {
+    background-color: var(--wave-medium);
+  }
+  
+  .bg-wave-light {
+    background-color: var(--wave-light);
+  }
+  
+  .bg-wave-purple {
+    background-color: var(--wave-purple);
+  }
+  
+  .bg-wave-cyan {
+    background-color: var(--wave-cyan);
+  }
+  
+  .bg-wave-orange {
+    background-color: var(--wave-orange);
+  }
+  
+  .text-wave-purple {
+    color: var(--wave-purple);
+  }
+  
+  .text-wave-cyan {
+    color: var(--wave-cyan);
+  }
+  
+  .text-wave-orange {
+    color: var(--wave-orange);
+  }
+  
+  .text-wave-dark {
+    color: var(--wave-dark);
+  }
+  
+  .border-wave-light {
+    border-color: var(--wave-light);
+  }
+  
+  .border-wave-purple {
+    border-color: var(--wave-purple);
+  }
+  
+  .border-wave-cyan {
+    border-color: var(--wave-cyan);
+  }
+  
+  .border-wave-orange {
+    border-color: var(--wave-orange);
+  }
+  
+  .line-clamp-1 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+  }
+  
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+}
+
+/* Custom animations */
+@keyframes glow {
+  0% { 
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.3); 
+  }
+  100% { 
+    box-shadow: 0 0 30px rgba(139, 92, 246, 0.6), 0 0 40px rgba(139, 92, 246, 0.3); 
+  }
+}
+
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.animate-glow {
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 3s ease-in-out infinite;
+}
+
+/* Scroll improvements */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--wave-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--wave-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--wave-purple);
+}
+
+/* Focus styles */
+.focus-visible:focus-visible {
+  outline: 2px solid var(--wave-purple);
+  outline-offset: 2px;
+}
+
+/* Selection styles */
+::selection {
+  background-color: var(--wave-purple);
+  color: white;
+}
+
+::-moz-selection {
+  background-color: var(--wave-purple);
+  color: white;
+}
